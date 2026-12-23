@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/jjy5627-create/kidsnote-backup-app-/main/app.apk.b64",
+  "apkEncoding": "base64",
+  "sha256": "90132420146a51a8939d19df79427007f5a148d67f5b34b18911a5ee0ca31858",
+  "notes": "업데이트 주소가 기본 설정됐어요. 이제 새 버전이 나오면 앱이 자동으로 알려줘요."
+}
