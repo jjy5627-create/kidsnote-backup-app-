@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.0",
+  "versionCode": 6,
+  "versionName": "0.4.0",
   "apkUrl": "https://raw.githubusercontent.com/jjy5627-create/kidsnote-backup-app-/main/app.apk.b64",
   "apkEncoding": "base64",
-  "sha256": "405f3835a5c931bfa5be0c4ddf636027acfbcf95a3bddaf19dd4eb504695ec7b",
-  "notes": "이제 OneDrive에 직접 업로드해요. 최근 알림장 1개 테스트 백업 버튼도 생겼어요."
+  "sha256": "423843be3bc6e58a31b05702be3d656bf01bf7cd2467399e5560842a94d29125",
+  "notes": "복잡한 Client ID 등록이 사라졌어요. 원드라이브 폴더를 한 번 고르면, 사진은 폰 앱 전용 폴더에 잠깐 저장됐다가 원드라이브로 복사되고 폰에서는 지워져요. 원드라이브에만 남습니다."
 }
