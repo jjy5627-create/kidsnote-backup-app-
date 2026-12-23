@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.1",
+  "versionCode": 5,
+  "versionName": "0.3.0",
   "apkUrl": "https://raw.githubusercontent.com/jjy5627-create/kidsnote-backup-app-/main/app.apk.b64",
   "apkEncoding": "base64",
-  "sha256": "18664ea7545d8a87b16ad6f3e1b672a56064e7dd8e20f76e89177b9a36e8b313",
-  "notes": "아이콘을 실제 키즈노트 아이콘에서 원드라이브 아이콘으로 사진이 이동하는 모습으로 바꿨어요."
+  "sha256": "405f3835a5c931bfa5be0c4ddf636027acfbcf95a3bddaf19dd4eb504695ec7b",
+  "notes": "이제 OneDrive에 직접 업로드해요. 최근 알림장 1개 테스트 백업 버튼도 생겼어요."
 }
