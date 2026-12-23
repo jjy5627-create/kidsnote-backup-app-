@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.0",
+  "versionCode": 4,
+  "versionName": "0.2.1",
   "apkUrl": "https://raw.githubusercontent.com/jjy5627-create/kidsnote-backup-app-/main/app.apk.b64",
   "apkEncoding": "base64",
-  "sha256": "26cbaf9afcce0f7b3eb1f9ec703d6aca1068be316bbb8ddd60a5586ca2d04cb5",
-  "notes": "아이디/비밀번호 저장 버튼이 생겼고, 키즈노트 스타일 테마와 새 아이콘(사진이 클라우드로 이동)으로 바뀌었어요. 저장 정보 암호화와 보안도 강화했습니다."
+  "sha256": "18664ea7545d8a87b16ad6f3e1b672a56064e7dd8e20f76e89177b9a36e8b313",
+  "notes": "아이콘을 실제 키즈노트 아이콘에서 원드라이브 아이콘으로 사진이 이동하는 모습으로 바꿨어요."
 }
