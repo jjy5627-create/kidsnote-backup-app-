@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.0",
+  "versionCode": 8,
+  "versionName": "0.6.0",
   "apkUrl": "https://raw.githubusercontent.com/jjy5627-create/kidsnote-backup-app-/main/app.apk.b64",
   "apkEncoding": "base64",
-  "sha256": "423843be3bc6e58a31b05702be3d656bf01bf7cd2467399e5560842a94d29125",
-  "notes": "복잡한 Client ID 등록이 사라졌어요. 원드라이브 폴더를 한 번 고르면, 사진은 폰 앱 전용 폴더에 잠깐 저장됐다가 원드라이브로 복사되고 폰에서는 지워져요. 원드라이브에만 남습니다."
+  "sha256": "be576d5134a0e03d3ee863a2effbbe04955f959085e8cf6215ef75d84bbee62a",
+  "notes": "이제 폴더만 고르면 그 폴더에 바로 저장돼요. 알림장/앨범/공지사항을 나눠 연도·날짜별로 정리하고, 파일 이름에도 날짜가 붙어요. 이미 받은 파일은 다시 받지 않습니다. 저장이 끝나면 원드라이브 앱에서 그 폴더를 업로드하세요."
 }
